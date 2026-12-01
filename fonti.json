@@ -9,90 +9,6 @@
     "nota": "Edizione 2027 non annunciata: data dell'edizione 2026 (03/05/2026); attesa a inizio maggio 2027"
   },
   {
-    "nome": "Verona Run Marathon",
-    "citta": "Verona",
-    "distanza": "maratona",
-    "data": "2026-11-15",
-    "data_confermata": true,
-    "fonte": "https://www.veronarunevents.it/"
-  },
-  {
-    "nome": "Verona Run Half Marathon",
-    "citta": "Verona",
-    "distanza": "mezza",
-    "data": "2026-11-15",
-    "data_confermata": true,
-    "fonte": "https://www.finishers.com/it/evento/maratona-di-verona",
-    "nota": "Data della mezza da aggregatore (stessa giornata della maratona, data confermata sul sito ufficiale)"
-  },
-  {
-    "nome": "Maratona Città di Palermo",
-    "citta": "Palermo",
-    "distanza": "maratona",
-    "data": "2026-11-15",
-    "data_confermata": true,
-    "fonte": "https://www.finishers.com/it/evento/maratona-di-palermo",
-    "nota": "Sito ufficiale non raggiungibile; scheda Finishers validata dall'organizzatore"
-  },
-  {
-    "nome": "Mezza Maratona Città di Palermo",
-    "citta": "Palermo",
-    "distanza": "mezza",
-    "data": "2026-11-15",
-    "data_confermata": true,
-    "fonte": "https://running.life/it/evento/maratona-di-palermo",
-    "nota": "Sito ufficiale non raggiungibile; stesso evento della maratona"
-  },
-  {
-    "nome": "Powerade Milano Half Marathon (ex Milano21)",
-    "citta": "Milano",
-    "distanza": "mezza",
-    "data": "2026-11-22",
-    "data_confermata": true,
-    "fonte": "https://followyourpassion.it/gare-running-cycling-triathlon/"
-  },
-  {
-    "nome": "Powerade Milano Half Marathon 10K",
-    "citta": "Milano",
-    "distanza": "10k",
-    "data": "2026-11-22",
-    "data_confermata": true,
-    "fonte": "https://www.finishers.com/en/event/milano21",
-    "nota": "10K nello stesso evento secondo aggregatori"
-  },
-  {
-    "nome": "Firenze Marathon",
-    "citta": "Firenze",
-    "distanza": "maratona",
-    "data": "2026-11-29",
-    "data_confermata": true,
-    "fonte": "https://www.firenzemarathon.it"
-  },
-  {
-    "nome": "10K Firenze Marathon",
-    "citta": "Firenze",
-    "distanza": "10k",
-    "data": "2026-11-29",
-    "data_confermata": true,
-    "fonte": "https://www.firenzemarathon.it"
-  },
-  {
-    "nome": "Fiat Torino City Marathon",
-    "citta": "Torino",
-    "distanza": "maratona",
-    "data": "2026-11-29",
-    "data_confermata": true,
-    "fonte": "https://www.fiatorinocitymarathon.it/"
-  },
-  {
-    "nome": "Torino City Half Marathon",
-    "citta": "Torino",
-    "distanza": "mezza",
-    "data": "2026-11-29",
-    "data_confermata": true,
-    "fonte": "https://www.fiatorinocitymarathon.it/city-half-marathon"
-  },
-  {
     "nome": "Prosecco Run (ex Treviso Marathon)",
     "citta": "Valdobbiadene/Conegliano (TV)",
     "distanza": "maratona",
@@ -250,7 +166,7 @@
     "data": "2027-03-07",
     "data_confermata": false,
     "fonte": "https://www.bolognamarathon.run/?lang=en",
-    "nota": "Il titolo del sito ufficiale indica il 7 marzo 2027, ma il sito non e' raggiungibile da qui: da verificare il programma gare (mezza) prima di confermare"
+    "nota": "Il sito ufficiale (letto il 2026-12-01) indica 7 marzo 2027 per l evento Termal Bologna Marathon ma non elenca la data della Run Tune Up (mezza): da verificare prima di confermare"
   },
   {
     "nome": "Brescia Art Marathon",

@@ -1,66 +1,6 @@
 {
-  "aggiornato": "2026-11-09",
+  "aggiornato": "2026-12-01",
   "gare": [
-    {
-      "nome": "Verona Run Marathon",
-      "citta": "Verona",
-      "distanza": "maratona",
-      "data": "2026-11-15"
-    },
-    {
-      "nome": "Verona Run Half Marathon",
-      "citta": "Verona",
-      "distanza": "mezza",
-      "data": "2026-11-15"
-    },
-    {
-      "nome": "Maratona Città di Palermo",
-      "citta": "Palermo",
-      "distanza": "maratona",
-      "data": "2026-11-15"
-    },
-    {
-      "nome": "Mezza Maratona Città di Palermo",
-      "citta": "Palermo",
-      "distanza": "mezza",
-      "data": "2026-11-15"
-    },
-    {
-      "nome": "Powerade Milano Half Marathon (ex Milano21)",
-      "citta": "Milano",
-      "distanza": "mezza",
-      "data": "2026-11-22"
-    },
-    {
-      "nome": "Powerade Milano Half Marathon 10K",
-      "citta": "Milano",
-      "distanza": "10k",
-      "data": "2026-11-22"
-    },
-    {
-      "nome": "Firenze Marathon",
-      "citta": "Firenze",
-      "distanza": "maratona",
-      "data": "2026-11-29"
-    },
-    {
-      "nome": "10K Firenze Marathon",
-      "citta": "Firenze",
-      "distanza": "10k",
-      "data": "2026-11-29"
-    },
-    {
-      "nome": "Fiat Torino City Marathon",
-      "citta": "Torino",
-      "distanza": "maratona",
-      "data": "2026-11-29"
-    },
-    {
-      "nome": "Torino City Half Marathon",
-      "citta": "Torino",
-      "distanza": "mezza",
-      "data": "2026-11-29"
-    },
     {
       "nome": "Maratona di Latina",
       "citta": "Latina",
