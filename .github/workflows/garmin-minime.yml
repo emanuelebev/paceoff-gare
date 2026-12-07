@@ -1,0 +1,60 @@
+# Ogni mattina guarda lo store Connect IQ: se Pace Off sull'orologio o Pace
+# Off km hanno una versione nuova, alza garminMinima o campoMinima in
+# versione.json, cosi' l'iPhone propone l'aggiornamento (le app Garmin non
+# si aggiornano da sole). Prima di salvare passa controlla.mjs. Se la
+# versione nuova va su meno orologi, non alza e apre una issue (GitHub
+# manda la mail). Le regole sono in garmin-minime.mjs. Deciso da Emanuele
+# il 7 dicembre 2026 (po-290).
+name: Le minime Garmin
+
+on:
+  schedule:
+    - cron: '37 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  minime:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Guarda lo store Garmin
+        id: guarda
+        run: node garmin-minime.mjs
+
+      - name: Controlla e salva
+        if: steps.guarda.outputs.cambiato == 'si'
+        env:
+          ALZATE: ${{ steps.guarda.outputs.alzate }}
+        run: |
+          node controlla.mjs
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add versione.json garmin-orologi.json
+          if [ -n "$ALZATE" ]; then MSG="Garmin: minima alzata da sola, $ALZATE"; else MSG="Garmin: gli orologi dello store"; fi
+          git commit -m "$MSG"
+          git pull --rebase -q && git push
+
+      - name: Apri o commenta la issue
+        if: steps.guarda.outputs.problemi != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROBLEMI: ${{ steps.guarda.outputs.problemi }}
+        run: |
+          TITOLO="Le minime Garmin: da guardare"
+          ORA=$(TZ=Europe/Rome date '+%d/%m/%Y %H:%M')
+          CORPO=$(printf 'Controllo del %s:\n\n%s\n\nDa guardare nella chat di Pace Off.' "$ORA" "$PROBLEMI")
+          aperta=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "in:title \"$TITOLO\"" --json number --jq '.[0].number // empty')
+          if [ -z "$aperta" ]; then
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITOLO" --body "$CORPO"
+          else
+            gh issue comment "$aperta" --repo "$GITHUB_REPOSITORY" --body "$CORPO"
+          fi
+          exit 1
